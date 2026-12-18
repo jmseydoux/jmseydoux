@@ -1,4 +1,7 @@
-## Hi there 👋
+## Salut👋, je m'appelle Jean-Marc
+
+Je suis un ingénieur en informatique qui ne développe plus depuis un moment, mais je vais m'y remettre :)
+J'aurai le temps, pendant ma *retraite*!
 
 <!--
 **jmseydoux/jmseydoux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
